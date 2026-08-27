@@ -1,0 +1,282 @@
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+p {
+    font-family: 'Alegreya Sans';
+}
+
+
+
+#hero,
+#habilidades,
+#contacto {
+    background-color: rgb(251, 212, 218);
+}
+
+#educacion,
+#sobre-mi,
+#footer {
+    background-color: rgb(146, 123, 112);
+}
+
+
+/* TIPOGRAFÍAS */
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Aboreto';
+}
+
+
+/* HERO */
+
+#hero h1,
+#hero h3 {
+    color: rgb(146, 123, 112);
+}
+
+
+/* NAVBAR */
+
+header ul {
+    background-color: rgb(146, 123, 112);
+}
+
+header .nav {
+    padding: 10px;
+    font-family: 'Montserrat';
+}
+
+.nav-link {
+    color: rgb(255, 211, 219);
+}
+
+.nav-link:hover {
+    color: rgb(100, 53, 72);
+}
+
+
+/*  SECCIONES    */
+
+section {
+    scroll-margin-top: 58px;
+}
+
+
+/* SOBRE MÍ */
+
+#sobre-mi table {
+    font-family: 'Montserrat';
+}
+
+#sobre-mi th {
+    color: rgb(146, 123, 112);
+}
+
+#sobre-mi h2,
+#sobre-mi p,
+#sobre-mi h4 {
+    color: rgb(255, 211, 219);
+}
+
+#sobre-mi .section-label,
+#sobre-mi h5 {
+    font-family: 'Montserrat';
+    letter-spacing: 5px;
+    color: rgb(255, 211, 219);
+}
+
+
+/* EDUCACIÓN */
+
+#educacion .section-label,
+#educacion h2 {
+    color: rgb(255, 211, 219);
+}
+
+
+/* Propuesta */
+
+#propuesta h4,
+#propuesta p,
+#propuesta li {
+    color: rgb(146, 123, 112);
+}
+
+
+/* TABLA */
+
+.table {
+    --bs-table-bg: transparent;
+}
+
+
+.tabla-educacion {
+    --bs-table-color: rgb(255, 211, 219);
+    --bs-table-border-color: rgb(255, 211, 219);
+    --bs-table-bg: transparent;
+}
+
+
+
+#sobre-mi .propuesta-item.border-top {
+    --bs-border-color: rgb(251, 212, 218);
+}
+
+
+/* contacto */
+
+.form-contacto .form-control,
+.form-contacto .form-select {
+
+    /* Color del texto */
+    --bs-body-color: rgb(146, 123, 112);
+
+    /* Color de los bordes */
+    --bs-border-color: rgb(146, 123, 112);
+
+    /* Color de la línea cuando el campo está activo */
+    --bs-focus-border-color: rgb(146, 123, 112);
+
+    /* Elimina el resplandor azul por defecto */
+    --bs-focus-box-shadow: none;
+}
+
+#contacto .section-label,
+#contacto h2{
+    color: rgb(120, 94, 85); ;
+}
+
+
+.form-contacto .form-label {
+    color: #cccccc;
+}
+
+
+/*   HABILIDADES */
+
+#habilidades h2,
+#habilidades h3 {
+    color:  rgb(120, 94, 85);
+}
+
+.card-habilidad.card {
+    background-color: rgb(120, 94, 85);
+    --bs-card-bg: rgb(120, 94, 85);
+    --bs-secondary-color: rgb(255, 211, 219);
+}
+
+.card-habilidad .card-title {
+    color: rgb(255, 211, 219);
+    letter-spacing: 1px;
+}
+
+.card-habilidad .card-text {
+    --bs-secondary-color: rgb(255, 211, 219);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+
+    header ul.nav {
+        padding: 6px 2px !important;
+        flex-wrap: nowrap;
+        width: 100%;
+    }
+
+    header .nav-link {
+        font-size: 9px;
+        padding: 5px 4px;
+        white-space: nowrap;
+    }
+
+
+    /* home */
+
+    #hero {
+        text-align: center;
+    }
+
+    #hero .texto-hero {
+        width: 100%;
+    }
+
+    #hero h1 {
+        font-size: 38px;
+    }
+
+    #hero h3 {
+        font-size: 19px;
+        margin-left: 0 !important;
+    }
+
+    #hero p {
+        font-size: 16px;
+        line-height: 1.4;
+        padding-left: 5px !important;
+        padding-right: 5px !important;
+        margin-left: 0 !important;
+    }
+
+    #hero img {
+        width: 45% !important;
+        margin-top: 25px;
+    }
+
+
+    /* SOBRE MÍ */
+
+    #sobre-mi {
+        min-height: auto !important;
+        padding-top: 75px;
+        padding-bottom: 45px;
+    }
+
+    #sobre-mi .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #sobre-mi h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    #sobre-mi .lead {
+        font-size: 16px;
+        line-height: 1.45;
+    }
+
+    #sobre-mi .propuestas {
+        padding-top: 10px !important;
+    }
+
+    #sobre-mi .propuesta-item {
+        padding-top: 15px !important;
+        padding-bottom: 15px !important;
+    }
+
+    #sobre-mi .propuesta-numero {
+        font-size: 20px !important;
+    }
+
+    #sobre-mi h4 {
+        font-size: 17px;
+    }
+
+    #sobre-mi .propuesta-item p {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+}
+
